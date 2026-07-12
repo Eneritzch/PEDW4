@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>PEDW4 - Cliente</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="contenedor">
+    <h1>PEDW4</h1>
+
+    <section class="tarjeta">
+      <h2>Registro</h2>
+      <input id="reg-nombre" placeholder="Nombre" />
+      <input id="reg-email" placeholder="Email" />
+      <input id="reg-password" type="password" placeholder="Contraseña" />
+      <button onclick="registrar()">Registrarme</button>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Login</h2>
+      <input id="log-email" placeholder="Email" />
+      <input id="log-password" type="password" placeholder="Contraseña" />
+      <button onclick="login()">Entrar</button>
+      <button class="google" onclick="loginGoogle()">Entrar con Google</button>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Mi perfil (ruta protegida)</h2>
+      <button onclick="verPerfil()">Ver mi perfil</button>
+    </section>
+
+    <section class="tarjeta">
+      <h2>Resultado</h2>
+      <pre id="salida">Aún no hay nada.</pre>
+    </section>
+  </main>
+
+  <script src="app.js"></script>
+</body>
+</html>

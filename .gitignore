@@ -1,0 +1,11 @@
+# Dependencias (se reinstalan con npm install)
+node_modules/
+**/node_modules/
+
+# Secretos: NUNCA se suben
+.env
+**/.env
+
+# Logs y basura del sistema
+*.log
+.DS_Store

@@ -1,0 +1,9 @@
+# Dependencias: NUNCA se suben a GitHub (se reinstalan con "npm install")
+node_modules/
+
+# Secretos: NUNCA se suben. Contiene tu contraseña de Mongo, etc.
+.env
+
+# Logs y basura del sistema
+*.log
+.DS_Store
