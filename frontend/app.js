@@ -1,5 +1,5 @@
 // URL de la API. En local es localhost; al desplegar se cambia por la de Render.
-const API = 'http://localhost:3000';
+const API = 'https://pedw4.onrender.com';
 
 const salida = document.getElementById('salida');
 
