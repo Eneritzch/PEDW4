@@ -125,12 +125,19 @@ Authorization: Bearer <token>
 
 ## Despliegue
 
+La aplicación está desplegada y funcionando:
+
+- **Front-End (Vercel):** https://pedw-4.vercel.app
+- **Back-End (Render):** https://pedw4.onrender.com
+
+Detalles:
+
 - **Back-End:** Render (servicio web apuntando a la carpeta `backend/`).
 - **Front-End:** Vercel (proyecto apuntando a la carpeta `frontend/`).
 
 Las variables de entorno del back-end se configuran en el panel de Render
 (no se sube el archivo `.env`).
 
-## Autor
-
-Jaione Cherres - UNEMI - PEDW4
+> Nota: el plan gratuito de Render suspende el servidor tras unos minutos de
+> inactividad, por lo que la primera petición puede tardar ~30-50 segundos en
+> responder mientras el servidor se reactiva.
